@@ -55,7 +55,7 @@ module.exports = {
                     log.log_write_console(error);
                     resolve(false);
                 }else{
-                    connection.execute("SELECT * FROM deposits WHERE credited = ? AND confirmations > ?",[0,config.wallet.minConfirmationsCredit],function (error, results, fields){
+                    connection.execute("SELECT * FROM deposits WHERE credited = ? AND confirmations >= ?",[0,config.wallet.minConfirmationsCredit],function (error, results, fields){
                         mysqlPool.releaseConnection(connection);
                         if(error)
                         {

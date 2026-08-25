@@ -69,13 +69,22 @@ module.exports = {
                 }
             }
             // Set reply fields
-            for (var i = 0 ; i < replyFields.length ; ++i){
-                if(replyFields[i][0] === 0 && replyFields[i][1] === 0){
-                    embed.addFields({ name: '\u200B', value: '\u200B', inline: replyFields[i][2] });
-                }else{
-                    embed.addFields({ name: replyFields[i][0], value: replyFields[i][1], inline: replyFields[i][2] });
-                }
-            }
+            // Set reply fields
+for (var i = 0 ; i < replyFields.length ; ++i){
+    if(replyFields[i][0] === 0 && replyFields[i][1] === 0){
+        embed.addFields({
+            name: '\u200B',
+            value: '\u200B',
+            inline: Boolean(replyFields[i][2])
+        });
+    }else{
+        embed.addFields({
+            name: String(replyFields[i][0] ?? ''),
+            value: String(replyFields[i][1] ?? '0'),
+            inline: Boolean(replyFields[i][2])
+        });
+    }
+}
             // Set reply footer
             if(replyFooter){
                 var replyFooterText = '';

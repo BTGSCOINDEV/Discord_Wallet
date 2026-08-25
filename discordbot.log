@@ -1,0 +1,272 @@
+[2026-08-25T02:21:15.150] [ERROR] discordbot - wallet_get_latest_deposits: Wallet query problem. (listTransactions)
+[2026-08-25T02:21:15.152] [ERROR] discordbot - RpcError: No wallet is loaded. Load a wallet using loadwallet or create a new one with createwallet. (Note: A default wallet is no longer automatically created)
+    at getRpcResult (/home/hp/cryptocurrency-crypto-bot/node_modules/altcoin-rpc/dist/src/parser.js:39:11)
+    at Client.rpc (/home/hp/cryptocurrency-crypto-bot/node_modules/altcoin-rpc/dist/src/parser.js:82:14)
+    at Client.tryCatcher (/home/hp/cryptocurrency-crypto-bot/node_modules/bluebird/js/release/util.js:16:23)
+    at Promise._settlePromiseFromHandler (/home/hp/cryptocurrency-crypto-bot/node_modules/bluebird/js/release/promise.js:512:31)
+    at Promise._settlePromise (/home/hp/cryptocurrency-crypto-bot/node_modules/bluebird/js/release/promise.js:569:18)
+    at Promise._settlePromise0 (/home/hp/cryptocurrency-crypto-bot/node_modules/bluebird/js/release/promise.js:614:10)
+    at Promise._settlePromises (/home/hp/cryptocurrency-crypto-bot/node_modules/bluebird/js/release/promise.js:694:18)
+    at Promise._fulfill (/home/hp/cryptocurrency-crypto-bot/node_modules/bluebird/js/release/promise.js:638:18)
+    at Request._callback (/home/hp/cryptocurrency-crypto-bot/node_modules/bluebird/js/release/nodeback.js:45:21)
+    at self.callback (/home/hp/cryptocurrency-crypto-bot/node_modules/request/request.js:185:22)
+    at Request.emit (node:events:519:28)
+    at Request.<anonymous> (/home/hp/cryptocurrency-crypto-bot/node_modules/request/request.js:1161:10)
+    at Request.emit (node:events:519:28)
+    at IncomingMessage.<anonymous> (/home/hp/cryptocurrency-crypto-bot/node_modules/request/request.js:1083:12)
+    at Object.onceWrapper (node:events:633:28)
+    at IncomingMessage.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: -18
+}
+[2026-08-25T02:21:55.138] [ERROR] discordbot - wallet_get_latest_deposits: Wallet query problem. (listTransactions)
+[2026-08-25T02:21:55.138] [ERROR] discordbot - RpcError: No wallet is loaded. Load a wallet using loadwallet or create a new one with createwallet. (Note: A default wallet is no longer automatically created)
+    at getRpcResult (/home/hp/cryptocurrency-crypto-bot/node_modules/altcoin-rpc/dist/src/parser.js:39:11)
+    at Client.rpc (/home/hp/cryptocurrency-crypto-bot/node_modules/altcoin-rpc/dist/src/parser.js:82:14)
+    at Client.tryCatcher (/home/hp/cryptocurrency-crypto-bot/node_modules/bluebird/js/release/util.js:16:23)
+    at Promise._settlePromiseFromHandler (/home/hp/cryptocurrency-crypto-bot/node_modules/bluebird/js/release/promise.js:512:31)
+    at Promise._settlePromise (/home/hp/cryptocurrency-crypto-bot/node_modules/bluebird/js/release/promise.js:569:18)
+    at Promise._settlePromise0 (/home/hp/cryptocurrency-crypto-bot/node_modules/bluebird/js/release/promise.js:614:10)
+    at Promise._settlePromises (/home/hp/cryptocurrency-crypto-bot/node_modules/bluebird/js/release/promise.js:694:18)
+    at Promise._fulfill (/home/hp/cryptocurrency-crypto-bot/node_modules/bluebird/js/release/promise.js:638:18)
+    at Request._callback (/home/hp/cryptocurrency-crypto-bot/node_modules/bluebird/js/release/nodeback.js:45:21)
+    at self.callback (/home/hp/cryptocurrency-crypto-bot/node_modules/request/request.js:185:22)
+    at Request.emit (node:events:519:28)
+    at Request.<anonymous> (/home/hp/cryptocurrency-crypto-bot/node_modules/request/request.js:1161:10)
+    at Request.emit (node:events:519:28)
+    at IncomingMessage.<anonymous> (/home/hp/cryptocurrency-crypto-bot/node_modules/request/request.js:1083:12)
+    at Object.onceWrapper (node:events:633:28)
+    at IncomingMessage.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: -18
+}
+[2026-08-25T02:28:33.918] [ERROR] discordbot - transaction_get_confirmed_deposits: MySQL query problem. (SELECT * FROM deposits WHERE credited = ? AND confirmations > ?)
+[2026-08-25T02:28:33.920] [ERROR] discordbot - Error: Table 'btgs_bot.deposits' doesn't exist
+    at Packet.asError (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/packets/packet.js:740:17)
+    at Prepare.execute (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/commands/command.js:29:26)
+    at PoolConnection.handlePacket (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:475:34)
+    at PacketParser.onPacket (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:93:12)
+    at PacketParser.executeStart (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/packet_parser.js:75:16)
+    at Socket.<anonymous> (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:100:25)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  code: 'ER_NO_SUCH_TABLE',
+  errno: 1146,
+  sqlState: '42S02',
+  sqlMessage: "Table 'btgs_bot.deposits' doesn't exist",
+  sql: 'SELECT * FROM deposits WHERE credited = ? AND confirmations > ?'
+}
+[2026-08-25T02:30:33.859] [ERROR] discordbot - transaction_get_confirmed_deposits: MySQL query problem. (SELECT * FROM deposits WHERE credited = ? AND confirmations > ?)
+[2026-08-25T02:30:33.859] [ERROR] discordbot - Error: Table 'btgs_bot.deposits' doesn't exist
+    at Packet.asError (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/packets/packet.js:740:17)
+    at Prepare.execute (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/commands/command.js:29:26)
+    at PoolConnection.handlePacket (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:475:34)
+    at PacketParser.onPacket (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:93:12)
+    at PacketParser.executeStart (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/packet_parser.js:75:16)
+    at Socket.<anonymous> (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:100:25)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  code: 'ER_NO_SUCH_TABLE',
+  errno: 1146,
+  sqlState: '42S02',
+  sqlMessage: "Table 'btgs_bot.deposits' doesn't exist",
+  sql: 'SELECT * FROM deposits WHERE credited = ? AND confirmations > ?'
+}
+[2026-08-25T02:32:33.869] [ERROR] discordbot - transaction_get_confirmed_deposits: MySQL query problem. (SELECT * FROM deposits WHERE credited = ? AND confirmations > ?)
+[2026-08-25T02:32:33.869] [ERROR] discordbot - Error: Table 'btgs_bot.deposits' doesn't exist
+    at Packet.asError (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/packets/packet.js:740:17)
+    at Prepare.execute (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/commands/command.js:29:26)
+    at PoolConnection.handlePacket (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:475:34)
+    at PacketParser.onPacket (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:93:12)
+    at PacketParser.executeStart (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/packet_parser.js:75:16)
+    at Socket.<anonymous> (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:100:25)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  code: 'ER_NO_SUCH_TABLE',
+  errno: 1146,
+  sqlState: '42S02',
+  sqlMessage: "Table 'btgs_bot.deposits' doesn't exist",
+  sql: 'SELECT * FROM deposits WHERE credited = ? AND confirmations > ?'
+}
+[2026-08-25T02:34:33.880] [ERROR] discordbot - transaction_get_confirmed_deposits: MySQL query problem. (SELECT * FROM deposits WHERE credited = ? AND confirmations > ?)
+[2026-08-25T02:34:33.880] [ERROR] discordbot - Error: Table 'btgs_bot.deposits' doesn't exist
+    at Packet.asError (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/packets/packet.js:740:17)
+    at Prepare.execute (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/commands/command.js:29:26)
+    at PoolConnection.handlePacket (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:475:34)
+    at PacketParser.onPacket (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:93:12)
+    at PacketParser.executeStart (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/packet_parser.js:75:16)
+    at Socket.<anonymous> (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:100:25)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  code: 'ER_NO_SUCH_TABLE',
+  errno: 1146,
+  sqlState: '42S02',
+  sqlMessage: "Table 'btgs_bot.deposits' doesn't exist",
+  sql: 'SELECT * FROM deposits WHERE credited = ? AND confirmations > ?'
+}
+[2026-08-25T02:36:33.890] [ERROR] discordbot - transaction_get_confirmed_deposits: MySQL query problem. (SELECT * FROM deposits WHERE credited = ? AND confirmations > ?)
+[2026-08-25T02:36:33.891] [ERROR] discordbot - Error: Table 'btgs_bot.deposits' doesn't exist
+    at Packet.asError (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/packets/packet.js:740:17)
+    at Prepare.execute (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/commands/command.js:29:26)
+    at PoolConnection.handlePacket (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:475:34)
+    at PacketParser.onPacket (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:93:12)
+    at PacketParser.executeStart (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/packet_parser.js:75:16)
+    at Socket.<anonymous> (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:100:25)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  code: 'ER_NO_SUCH_TABLE',
+  errno: 1146,
+  sqlState: '42S02',
+  sqlMessage: "Table 'btgs_bot.deposits' doesn't exist",
+  sql: 'SELECT * FROM deposits WHERE credited = ? AND confirmations > ?'
+}
+[2026-08-25T02:38:33.899] [ERROR] discordbot - transaction_get_confirmed_deposits: MySQL query problem. (SELECT * FROM deposits WHERE credited = ? AND confirmations > ?)
+[2026-08-25T02:38:33.899] [ERROR] discordbot - Error: Table 'btgs_bot.deposits' doesn't exist
+    at Packet.asError (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/packets/packet.js:740:17)
+    at Prepare.execute (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/commands/command.js:29:26)
+    at PoolConnection.handlePacket (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:475:34)
+    at PacketParser.onPacket (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:93:12)
+    at PacketParser.executeStart (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/packet_parser.js:75:16)
+    at Socket.<anonymous> (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:100:25)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  code: 'ER_NO_SUCH_TABLE',
+  errno: 1146,
+  sqlState: '42S02',
+  sqlMessage: "Table 'btgs_bot.deposits' doesn't exist",
+  sql: 'SELECT * FROM deposits WHERE credited = ? AND confirmations > ?'
+}
+[2026-08-25T02:40:12.191] [ERROR] discordbot - user_registered_check: MySQL query problem. (SELECT * FROM user WHERE discord_id = ?)
+[2026-08-25T02:40:12.191] [ERROR] discordbot - Error: Table 'btgs_bot.user' doesn't exist
+    at Packet.asError (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/packets/packet.js:740:17)
+    at Prepare.execute (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/commands/command.js:29:26)
+    at PoolConnection.handlePacket (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:475:34)
+    at PacketParser.onPacket (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:93:12)
+    at PacketParser.executeStart (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/packet_parser.js:75:16)
+    at Socket.<anonymous> (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:100:25)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  code: 'ER_NO_SUCH_TABLE',
+  errno: 1146,
+  sqlState: '42S02',
+  sqlMessage: "Table 'btgs_bot.user' doesn't exist",
+  sql: 'SELECT * FROM user WHERE discord_id = ?'
+}
+[2026-08-25T02:40:33.908] [ERROR] discordbot - transaction_get_confirmed_deposits: MySQL query problem. (SELECT * FROM deposits WHERE credited = ? AND confirmations > ?)
+[2026-08-25T02:40:33.908] [ERROR] discordbot - Error: Table 'btgs_bot.deposits' doesn't exist
+    at Packet.asError (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/packets/packet.js:740:17)
+    at Prepare.execute (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/commands/command.js:29:26)
+    at PoolConnection.handlePacket (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:475:34)
+    at PacketParser.onPacket (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:93:12)
+    at PacketParser.executeStart (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/packet_parser.js:75:16)
+    at Socket.<anonymous> (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:100:25)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  code: 'ER_NO_SUCH_TABLE',
+  errno: 1146,
+  sqlState: '42S02',
+  sqlMessage: "Table 'btgs_bot.deposits' doesn't exist",
+  sql: 'SELECT * FROM deposits WHERE credited = ? AND confirmations > ?'
+}
+[2026-08-25T02:41:36.509] [ERROR] discordbot - user_registered_check: MySQL query problem. (SELECT * FROM user WHERE discord_id = ?)
+[2026-08-25T02:41:36.510] [ERROR] discordbot - Error: Table 'btgs_bot.user' doesn't exist
+    at Packet.asError (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/packets/packet.js:740:17)
+    at Prepare.execute (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/commands/command.js:29:26)
+    at PoolConnection.handlePacket (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:475:34)
+    at PacketParser.onPacket (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:93:12)
+    at PacketParser.executeStart (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/packet_parser.js:75:16)
+    at Socket.<anonymous> (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:100:25)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  code: 'ER_NO_SUCH_TABLE',
+  errno: 1146,
+  sqlState: '42S02',
+  sqlMessage: "Table 'btgs_bot.user' doesn't exist",
+  sql: 'SELECT * FROM user WHERE discord_id = ?'
+}
+[2026-08-25T02:41:44.555] [ERROR] discordbot - user_registered_check: MySQL query problem. (SELECT * FROM user WHERE discord_id = ?)
+[2026-08-25T02:41:44.555] [ERROR] discordbot - Error: Table 'btgs_bot.user' doesn't exist
+    at Packet.asError (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/packets/packet.js:740:17)
+    at Prepare.execute (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/commands/command.js:29:26)
+    at PoolConnection.handlePacket (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:475:34)
+    at PacketParser.onPacket (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:93:12)
+    at PacketParser.executeStart (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/packet_parser.js:75:16)
+    at Socket.<anonymous> (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:100:25)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  code: 'ER_NO_SUCH_TABLE',
+  errno: 1146,
+  sqlState: '42S02',
+  sqlMessage: "Table 'btgs_bot.user' doesn't exist",
+  sql: 'SELECT * FROM user WHERE discord_id = ?'
+}
+[2026-08-25T02:42:33.917] [ERROR] discordbot - transaction_get_confirmed_deposits: MySQL query problem. (SELECT * FROM deposits WHERE credited = ? AND confirmations > ?)
+[2026-08-25T02:42:33.917] [ERROR] discordbot - Error: Table 'btgs_bot.deposits' doesn't exist
+    at Packet.asError (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/packets/packet.js:740:17)
+    at Prepare.execute (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/commands/command.js:29:26)
+    at PoolConnection.handlePacket (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:475:34)
+    at PacketParser.onPacket (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:93:12)
+    at PacketParser.executeStart (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/packet_parser.js:75:16)
+    at Socket.<anonymous> (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:100:25)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  code: 'ER_NO_SUCH_TABLE',
+  errno: 1146,
+  sqlState: '42S02',
+  sqlMessage: "Table 'btgs_bot.deposits' doesn't exist",
+  sql: 'SELECT * FROM deposits WHERE credited = ? AND confirmations > ?'
+}
+[2026-08-25T02:44:33.923] [ERROR] discordbot - transaction_get_confirmed_deposits: MySQL query problem. (SELECT * FROM deposits WHERE credited = ? AND confirmations > ?)
+[2026-08-25T02:44:33.923] [ERROR] discordbot - Error: Table 'btgs_bot.deposits' doesn't exist
+    at Packet.asError (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/packets/packet.js:740:17)
+    at Prepare.execute (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/commands/command.js:29:26)
+    at PoolConnection.handlePacket (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:475:34)
+    at PacketParser.onPacket (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:93:12)
+    at PacketParser.executeStart (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/packet_parser.js:75:16)
+    at Socket.<anonymous> (/home/hp/cryptocurrency-crypto-bot/node_modules/mysql2/lib/base/connection.js:100:25)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  code: 'ER_NO_SUCH_TABLE',
+  errno: 1146,
+  sqlState: '42S02',
+  sqlMessage: "Table 'btgs_bot.deposits' doesn't exist",
+  sql: 'SELECT * FROM deposits WHERE credited = ? AND confirmations > ?'
+}
