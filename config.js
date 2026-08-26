@@ -29,18 +29,18 @@ module.exports = {
     }, 
     "mysql":{ // Dont forget to import the empty database before starting the bot
         "dbHost": process.env.DB_HOST || "127.0.0.1", // Database server
-        "dbName": process.env.DB_NAME || "btgs_bot", // Database name
-        "dbUser": process.env.DB_USER || "btgs_bot", // Database user
+        "dbName": process.env.DB_NAME || "", // Database name
+        "dbUser": process.env.DB_USER || "", // Database user
         "dbPassword": process.env.DB_PASSWORD || "", // Database password
         "dbPort": process.env.DB_PORT || 3306, // Database port
         "connectionLimit": 20, // Database maximal database pool connections
         "waitForConnections": true, // If true, the pool will queue the connection request and call it when one becomes available
     },
     "wallet":{
-        "server": process.env.WALLET_SERVER || "185.27.135.131", // Wallet server
-        "user": process.env.WALLET_USER || "admin", // Wallet username
+        "server": process.env.WALLET_SERVER || "", // Wallet server
+        "user": process.env.WALLET_USER || "", // Wallet username
         "password": process.env.WALLET_PASSWORD || "", // Wallet password
-        "port": process.env.WALLET_PORT || "18881", // Wallet port
+        "port": process.env.WALLET_PORT || "", // Wallet port
         // TODO ENCRYPTION KEY FOR WALLET
         "coinSymbol": "BitcoinGold", // Coin name
         "coinSymbolShort": "BTGS", // Coin name
